@@ -48,9 +48,9 @@ Escalation comes after 2 minutes for red and 15 minutes for amber, adjustable pe
   responder, after the call for help, and only when there is airtime to spare
   ([decision 12](design-decisions.md#d12)).
 - Red and amber are sent at once over every route that works without the caller's help, not
-  just the first, and the responder app removes duplicates by request and message number. This
-  replaces the "first route that works" order in [decision 8](design-decisions.md#d8). Mesh sends
-  stay within the duty-cycle limit, so follow-ups go over the mesh only if no other route worked.
+  just the first, and the responder app removes duplicates by request and message number
+  ([decision 8](design-decisions.md#d8)). Mesh sends stay within the duty-cycle limit, so
+  follow-ups go over the mesh only if no other route worked.
 - A responder's acknowledgement goes back the same way. The caller sees "Seen by a responder"
   only after a human pressed acknowledge, and a cross if nothing could be sent at all.
 

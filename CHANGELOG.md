@@ -10,6 +10,10 @@ Done work, newest first. Open items live in the issue tracker.
   no longer says the system needs no mains electricity while the box runs on mains: it now keeps
   working in a power cut. The README drops the dead dev.help.andeye.com address, and
   `site/andeye-eye.js` names Help&I, not Events&I, with the right path to the licence.
+- [x] **Two stale lines in the docs** - `docs/app-spec.md` said that sending over every route at
+  once replaces the "first route that works" order in decision 8, which has itself said every
+  route at once since 27 October: it now simply cites the decision. `tests/MANUAL-TESTS.md` said
+  "No tests yet" above its first test, and now says there are no hardware tests yet.
 
 ## 2026-10-27
 
