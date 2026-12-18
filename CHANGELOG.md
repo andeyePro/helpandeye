@@ -2,6 +2,15 @@
 
 Done work, newest first. Open items live in the issue tracker.
 
+## 2026-12-18
+
+- [x] **Launch review fixes** - from the 18 December launch review. A missing page now shows a
+  "This page isn't here" page with a link home and status 404, not an empty response
+  (`site/404.html`, `not_found_handling` in `wrangler.jsonc`, MANUAL-TESTS Website 1). The README
+  no longer says the system needs no mains electricity while the box runs on mains: it now keeps
+  working in a power cut. The README drops the dead dev.help.andeye.com address, and
+  `site/andeye-eye.js` names Help&I, not Events&I, with the right path to the licence.
+
 ## 2026-10-27
 
 - [x] **Caller's text and position may go over the mesh** - decision 12, AGENTS, CONTRIBUTING,

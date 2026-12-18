@@ -1,4 +1,4 @@
-// Events&I – Copyright (C) 2026 andeye Ltd. AGPL-3.0, see ../../LICENSE.
+// Help&I – Copyright (C) 2026 andeye Ltd. AGPL-3.0, see ../LICENSE.
 // The andeye mark, drawn live from the brand geometry (viewBox 0 0 365 235,
 // stroke 17, translate 18.0915,17.9436) with an eyelid wink: only the two
 // lid cubics' control points move; the corners and the left flourish stay

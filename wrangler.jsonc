@@ -1,7 +1,7 @@
 {
   "name": "helpandeye",
   "compatibility_date": "2026-10-01",
-  "assets": { "directory": "./site" },
+  "assets": { "directory": "./site", "not_found_handling": "404-page" },
   "previews": {},
   "env": {
     "dev": { "name": "helpandeye-dev" }

@@ -2,7 +2,7 @@
 
 **Resilient call-for-help system.** Press a button and reach people who know you, over whatever
 still works: the internet, your mobile network, another mobile network, or a local radio mesh
-that needs no mains electricity, no internet and no licence.
+that keeps working in a power cut and needs no internet and no licence.
 
 Status: **pre-alpha, design stage.** Nothing here is ready to rely on.
 
@@ -126,9 +126,8 @@ sold to others will need UKCA/RED conformity before release.
 
 `site/` is plain HTML with no build step. Cloudflare serves it as a Worker with static assets,
 configured in `wrangler.jsonc` and built from this repository by Workers Builds: `main` is
-https://help.andeye.com, `dev` is https://dev.help.andeye.com, and every other branch gets a
-preview URL on `workers.dev`. Change the site on a branch, merge to `dev` to review it, then merge
-`dev` to `main` to go live.
+https://help.andeye.com, and every other branch gets a preview URL on `workers.dev`. Change the
+site on a branch, check it on that preview, then merge to `main` to go live.
 
 ## Contributing
 
