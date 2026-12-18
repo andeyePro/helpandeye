@@ -10,4 +10,5 @@ section here in the same commit.
 
 1. Open https://help.andeye.com/no-such-page (or the branch's `workers.dev` preview with the same
    path). The page says "This page isn't here", shows the Help&I mark, and its button goes to the
-   home page. The browser's developer tools show status 404, not 200.
+   home page. Below the button it says that Help&I does not replace 999. The browser's developer
+   tools show status 404, not 200.

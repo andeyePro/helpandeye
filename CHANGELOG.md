@@ -14,6 +14,8 @@ Done work, newest first. Open items live in the issue tracker.
   once replaces the "first route that works" order in decision 8, which has itself said every
   route at once since 27 October: it now simply cites the decision. `tests/MANUAL-TESTS.md` said
   "No tests yet" above its first test, and now says there are no hardware tests yet.
+- [x] **The 404 page says Help&I does not replace 999** - the home page says so, and a mistyped
+  link should not be the one page that leaves it out (`site/404.html`, MANUAL-TESTS Website 1).
 
 ## 2026-10-27
 
