@@ -9,7 +9,8 @@ Done work, newest first. Open items live in the issue tracker.
   (`site/404.html`, `not_found_handling` in `wrangler.jsonc`, MANUAL-TESTS Website 1). The README
   no longer says the system needs no mains electricity while the box runs on mains: it now keeps
   working in a power cut. The README drops the dead dev.help.andeye.com address, and
-  `site/andeye-eye.js` names Help&I, not Events&I, with the right path to the licence.
+  `site/andeye-eye.js` names Help&I, not Events&I, with the right path to the licence. The comment in
+  `site/index.html` now says the eye script is adapted from the kit, not copied verbatim.
 - [x] **Two stale lines in the docs** - `docs/app-spec.md` said that sending over every route at
   once replaces the "first route that works" order in decision 8, which has itself said every
   route at once since 27 October: it now simply cites the decision. `tests/MANUAL-TESTS.md` said
